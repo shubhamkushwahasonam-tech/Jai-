@@ -17,4 +17,8 @@ On a computer, open the `JAI-Personal-AI` folder in Android Studio, allow Gradle
 
 On an Android phone, copy this whole folder onto the device, open it in an Android IDE that supports Gradle and Jetpack Compose (for example AndroidIDE), install the requested Android SDK components, and run the `:app:assembleDebug` Gradle task. IDE setup and compatibility can vary by phone.
 
-The project targets Android SDK 35 and uses Android Gradle Plugin 8.7.3. This development workspace does not have the Android SDK, and its network cannot reach Google's Android Maven repository; an APK could not be built here. The project still needs its first build in an Android SDK-equipped environment.
+The project targets Android SDK 35 and uses Android Gradle Plugin 8.7.3. This development workspace does not have the Android SDK, so the APK is built in GitHub Actions.
+
+## Installable debug APK
+
+The current debug APK is available at [JAI v0.1.0 APK](https://github.com/shubhamkushwahasonam-tech/Jai-/raw/refs/heads/main/builds/JAI-v0.1.0.apk). This is a debug-signed APK; Android may ask you to allow installs from your browser.
